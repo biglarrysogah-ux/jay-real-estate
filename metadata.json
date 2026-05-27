@@ -1,0 +1,6 @@
+{
+  "name": "Larry Real Estate",
+  "description": "A elegant and modern real estate showcase for Larry Real Estate, displaying luxury, comfort, and affordable homes with premium visual design, instant Whatsapp scheduling, and phone communication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

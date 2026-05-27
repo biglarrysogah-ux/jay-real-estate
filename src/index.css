@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-neutral-950: #050b1a;
+  --color-neutral-900: #0a1125;
+  --color-neutral-850: #101a30;
+  --color-neutral-800: #182442;
+  
+  --color-gold-50: #fdfaf4;
+  --color-gold-100: #fbf4e5;
+  --color-gold-200: #e8d09f;
+  --color-gold-300: #e2c286;
+  --color-gold-400: #dab26b;
+  --color-gold-500: #c5a059;
+  --color-gold-600: #b08d4a;
+  --color-gold-700: #8c6d35;
+  --color-gold-800: #664f24;
+  --color-gold-900: #423214;
+  --color-gold: #c5a059;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
